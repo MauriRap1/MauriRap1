@@ -25,10 +25,10 @@ Apasionado por la infraestructura de redes, la continuidad operativa (NOC/Soport
 
 ### 🚀 Proyecto Destacado
 
-* **[📡 Gemelo Digital de Gabinete de Telecomunicaciones (ML + Ciberseguridad)](https://github.com):** Simulación ciberfísica en Python con predicción temprana de fallas mediante Random Forest (86,8 % de Recall) y seguridad criptográfica de telemetría.
+* <a href="https://github.com">📡 Gemelo Digital de Gabinete de Telecomunicaciones (ML + Ciberseguridad)</a>: Simulación ciberfísica en Python con predicción temprana de fallas mediante Random Forest (86,8 % de Recall) y seguridad criptográfica de telemetría.
 
 ---
 
 ### 📫 Conecta conmigo
 
-* **LinkedIn:** [://linkedin.com](www.linkedin.com/in/mauriciofarias-redes)
+* **LinkedIn:** <a href="https://linkedin.com">https://linkedin.com</a>
